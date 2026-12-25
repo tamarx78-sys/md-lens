@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset=".68" stop-color="#f1f7fa"/><stop offset="1" stop-color="#cbdce6"/></linearGradient>
+<linearGradient id="fold" x2=".7" y2="1"><stop stop-color="#d4e9f1"/><stop offset="1" stop-color="#8eb4c3"/></linearGradient>
+</defs>
+<path d="M188 22H594L904 332V922Q904 1002 824 1002H188Q120 1002 120 934V90Q120 22 188 22Z" fill="url(#paper)" stroke="#7595a3" stroke-width="12" stroke-linejoin="round"/>
+<path d="M588 30V280Q588 360 668 360H895V336Z" fill="#668b9a" opacity=".24"/>
+<path d="M594 22V266Q594 332 660 332H904Z" fill="url(#fold)" stroke="#7595a3" stroke-width="12" stroke-linejoin="round"/>
+<path d="M229 153H478M229 244H407" fill="none" stroke="#7799a6" stroke-width="36" stroke-linecap="round"/>
+<g transform="translate(169 302) scale(.67)"><defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#143D47" />
+      <stop offset="50%" stop-color="#0B272E" />
+      <stop offset="100%" stop-color="#05171C" />
+    </linearGradient>
+
+    <linearGradient id="bg-border" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D6A78" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#030D10" stop-opacity="0.8" />
+    </linearGradient>
+
+    <linearGradient id="white-bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#F1F5F8" />
+      <stop offset="100%" stop-color="#DCE4EA" />
+    </linearGradient>
+
+    <linearGradient id="cyan-arrow-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5CE6F5" />
+      <stop offset="50%" stop-color="#35CEE0" />
+      <stop offset="100%" stop-color="#1FA8BA" />
+    </linearGradient>
+
+    <filter id="base-shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#020B0E" flood-opacity="0.75" />
+    </filter>
+
+    <filter id="weave-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#031216" flood-opacity="0.65" />
+    </filter>
+
+    <clipPath id="clip-top-left-overlap">
+      <rect x="305" y="310" width="220" height="174" />
+    </clipPath>
+
+    <clipPath id="clip-bottom-right-overlap">
+      <rect x="499" y="540" width="220" height="174" />
+    </clipPath>
+  </defs>
+
+  <rect x="64" y="64" width="896" height="896" rx="200" ry="200" fill="url(#bg-grad)" stroke="url(#bg-border)" stroke-width="6" />
+
+  <g filter="url(#base-shadow)">
+    <g id="arrows-base">
+      <path id="right" transform="translate(32 -20)" d="M 245 385 
+               H 725 
+               L 702 355 
+               C 692 342, 701 325, 718 325 
+               H 744 
+               C 752 325, 760 329, 765 335 
+               L 832 412 
+               C 838 419, 838 429, 832 436 
+               L 765 513 
+               C 760 519, 752 523, 744 523 
+               H 718 
+               C 701 523, 692 506, 702 493 
+               L 725 463 
+               H 245 
+               C 231 463, 220 452, 220 438 
+               V 410 
+               C 220 396, 231 385, 245 385 Z" 
+            fill="url(#cyan-arrow-grad)" />
+
+      <path id="left" transform="translate(-32 20)" d="M 779 561 
+               H 299 
+               L 322 531 
+               C 332 518, 323 501, 306 501 
+               H 280 
+               C 272 501, 264 505, 259 511 
+               L 192 588 
+               C 186 595, 186 605, 192 612 
+               L 259 689 
+               C 264 695, 272 699, 280 699 
+               H 306 
+               C 323 699, 332 682, 322 669 
+               L 299 639 
+               H 779 
+               C 793 639, 804 628, 804 614 
+               V 586 
+               C 804 572, 793 561, 779 561 Z" 
+            fill="url(#cyan-arrow-grad)" />
+    </g>
+
+    <g id="hash-bars" filter="url(#weave-shadow)">
+      <rect x="369" y="210" width="76" height="604" rx="22" ry="22" 
+            transform="translate(512 512) skewX(-13.5) translate(-512 -512)" 
+            fill="url(#white-bar-grad)" />
+      <rect x="579" y="210" width="76" height="604" rx="22" ry="22" 
+            transform="translate(512 512) skewX(-13.5) translate(-512 -512)" 
+            fill="url(#white-bar-grad)" />
+    </g>
+
+    <g clip-path="url(#clip-top-left-overlap)" filter="url(#weave-shadow)">
+      <use xlink:href="#right"/>
+    </g>
+
+    <g clip-path="url(#clip-bottom-right-overlap)" filter="url(#weave-shadow)">
+      <use xlink:href="#left"/>
+    </g>
+  </g>
+</g></svg>
