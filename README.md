@@ -6,7 +6,7 @@ MD Lens is a Windows viewer for local Markdown. It opens documents in a dedicate
 
 ## Quick start
 
-1. Install Google Chrome on Windows 11. Download `MDLens-2.2-Windows.zip` from Releases and extract all files to a folder you plan to keep.
+1. Install Google Chrome on Windows 11. Download [`MDLens-2.2-Windows.zip`](https://github.com/tamarx78-sys/md-lens/releases/download/v2.2/MDLens-2.2-Windows.zip) and extract all files to a folder you plan to keep.
 2. Launch `MDLens.exe`. Select **開く** (Open), press Ctrl+O, or drop Markdown files onto the viewer. You can also drop files onto the executable.
 3. To translate, right-click the document and choose Chrome’s translation command. Choose the target language in Chrome.
 

@@ -6,7 +6,7 @@ MD Lens は Windows でローカルの Markdown を読むためのビューア�
 
 ## 使い方
 
-1. Windows 11 に Google Chrome をインストールします。Releases から `MDLens-2.2-Windows.zip` をダウンロードし、使い続けるフォルダーにすべて展開します。
+1. Windows 11 に Google Chrome をインストールします。[`MDLens-2.2-Windows.zip`](https://github.com/tamarx78-sys/md-lens/releases/download/v2.2/MDLens-2.2-Windows.zip) をダウンロードし、使い続けるフォルダーにすべて展開します。
 2. `MDLens.exe` を起動し、**開く**、Ctrl+O、またはウィンドウへのドラッグ＆ドロップで Markdown を読み込みます。ファイルを直接 EXE にドロップして起動することもできます。
 3. 翻訳するには、本文を右クリックして Chrome の翻訳を選びます。翻訳先の言語は Chrome 側で選べます。
 
