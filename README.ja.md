@@ -12,6 +12,12 @@ MD Lens は Windows でローカルの Markdown を読むためのビューア�
 
 タブで文書を切り替え、左上のボタンで目次を開きます。Ctrl+F で検索し、Esc で目次を閉じられます。倍率の数字を押すと 100% に戻ります。**〈/〉** で原文の Markdown を表示し、コード欄の **コピー** で翻訳前のコードをコピーできます。
 
+## スクリーンショット
+
+![ショートカットの表と PowerShell のコード例を表示した MD Lens 2.2](docs/images/md-lens-2.2.png)
+
+画像で使用した文書は [サンプル Markdown](examples/md-lens-sample.md) から取得できます。
+
 ## ダブルクリックで開くには
 
 1. `MDLens.exe`、`MDLensSetup.exe`、`MDLens-Document.ico` を同じフォルダーに置きます。

@@ -12,6 +12,12 @@ MD Lens is a Windows viewer for local Markdown. It opens documents in a dedicate
 
 Use the tabs to switch documents and the top-left button to open the outline. Press Ctrl+F to search or Esc to close the outline. Click the zoom percentage to reset it to 100%. The **〈/〉** button shows the original Markdown, and **コピー** (Copy) copies the original code from a code block.
 
+## Screenshot
+
+![MD Lens 2.2 displaying a shortcut table and a PowerShell code block](docs/images/md-lens-2.2.png)
+
+Try the [sample Markdown](examples/md-lens-sample.md) shown here.
+
 ## Open Markdown files by double-clicking
 
 1. Keep `MDLens.exe`, `MDLensSetup.exe`, and `MDLens-Document.ico` together.
